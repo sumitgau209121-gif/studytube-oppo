@@ -1,0 +1,44 @@
+/* YouTube ReadingGuard AI v3.1 — Oppo Mobile Zero-Lag CSS */
+html.rg-block-shorts ytm-reel-shelf-renderer,
+html.rg-block-shorts ytm-reel-item-renderer,
+html.rg-block-shorts ytm-rich-section-renderer:has(ytm-reel-shelf-renderer),
+html.rg-block-shorts ytm-rich-section-renderer:has(ytm-shorts-lockup-view-model),
+html.rg-block-shorts ytm-rich-section-renderer:has(ytm-shorts-lockup-view-model-v2),
+html.rg-block-shorts grid-shelf-view-model:has(ytm-shorts-lockup-view-model),
+html.rg-block-shorts ytm-shorts-lockup-view-model,
+html.rg-block-shorts ytm-shorts-lockup-view-model-v2,
+html.rg-block-shorts ytm-pivot-bar-item-renderer:has(.pivot-shorts),
+html.rg-block-shorts ytm-pivot-bar-item-renderer:has([aria-label="Shorts"]),
+html.rg-block-shorts a[href^="/shorts"],
+html.rg-block-shorts ytm-rich-item-renderer:has(a[href*="/shorts/"]),
+html.rg-block-shorts ytm-video-with-context-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+.rg-hidden-card { display: none !important; visibility: hidden !important; }
+#rg-home-banner {
+  margin: 8px 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(16,185,129,0.16), rgba(37,99,235,0.16));
+  border: 1px solid rgba(16,185,129,0.35);
+  color: #f8fafc;
+  font-family: -apple-system, Roboto, sans-serif;
+  font-size: 12px;
+}
+#rg-block-overlay {
+  position: fixed !important; inset: 0 !important; z-index: 2147483647 !important;
+  background: #06090f !important; color: #f8fafc !important;
+  display: flex !important; align-items: center !important; justify-content: center !important;
+  padding: 20px !important; font-family: Roboto, sans-serif !important;
+}
+.rg-card {
+  width: 100%; max-width: 380px; background: #111827; border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 18px; padding: 22px; text-align: center;
+}
+.rg-btn-primary {
+  width: 100%; padding: 11px; border-radius: 10px; border: none; background: #2563eb;
+  color: #fff; font-weight: 700; font-size: 13px; margin-top: 10px;
+}
