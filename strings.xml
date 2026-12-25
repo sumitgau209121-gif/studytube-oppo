@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyTube Guard</string>
+    <string name="accessibility_service_label">StudyTube Guard — Official YouTube Guard</string>
+    <string name="accessibility_service_desc">Automatically blocks YouTube Shorts and non-study videos inside the official YouTube app on Oppo phones with 0% idle battery usage.</string>
+</resources>
